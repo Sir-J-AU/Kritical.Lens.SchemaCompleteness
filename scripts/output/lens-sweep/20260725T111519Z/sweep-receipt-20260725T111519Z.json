@@ -1,0 +1,74 @@
+{
+  "tool": "Invoke-KriticalLensSweep",
+  "waveTag": "WAVE-20260719-LENS-SWEEP-REAL",
+  "generatedUtc": "20260725T111519Z",
+  "root": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.Lens.SchemaCompleteness",
+  "alRoot": null,
+  "outputDir": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.Lens.SchemaCompleteness\\scripts\\output\\lens-sweep\\20260725T111519Z",
+  "childCount": 6,
+  "ranCount": 3,
+  "skippedCount": 3,
+  "errorCount": 0,
+  "children": [
+    {
+      "child": "Kritical.Lens.PSGraph",
+      "ran": true,
+      "skipped": false,
+      "reason": null,
+      "error": null,
+      "durationMs": 733,
+      "mdPath": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.Lens.SchemaCompleteness\\scripts\\output\\lens-sweep\\20260725T111519Z\\Kritical.Lens.PSGraph.md",
+      "jsonPath": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.Lens.SchemaCompleteness\\scripts\\output\\lens-sweep\\20260725T111519Z\\Kritical.Lens.PSGraph.json"
+    },
+    {
+      "child": "Kritical.Lens.SqlMiner",
+      "ran": true,
+      "skipped": false,
+      "reason": null,
+      "error": null,
+      "durationMs": 130,
+      "mdPath": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.Lens.SchemaCompleteness\\scripts\\output\\lens-sweep\\20260725T111519Z\\Kritical.Lens.SqlMiner.md",
+      "jsonPath": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.Lens.SchemaCompleteness\\scripts\\output\\lens-sweep\\20260725T111519Z\\Kritical.Lens.SqlMiner.json"
+    },
+    {
+      "child": "Kritical.Lens.CompareAndBounce",
+      "ran": true,
+      "skipped": false,
+      "reason": null,
+      "error": null,
+      "durationMs": 591,
+      "mdPath": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.Lens.SchemaCompleteness\\scripts\\output\\lens-sweep\\20260725T111519Z\\Kritical.Lens.CompareAndBounce.md",
+      "jsonPath": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.Lens.SchemaCompleteness\\scripts\\output\\lens-sweep\\20260725T111519Z\\Kritical.Lens.CompareAndBounce.json"
+    },
+    {
+      "child": "Kritical.Lens.CodeGraph",
+      "ran": false,
+      "skipped": true,
+      "reason": "no AL project root (app.json) found under -Root; pass -AlRoot to run this analyzer",
+      "error": null,
+      "durationMs": 0,
+      "mdPath": null,
+      "jsonPath": null
+    },
+    {
+      "child": "Kritical.Lens.ALDependencyMatrix",
+      "ran": false,
+      "skipped": true,
+      "reason": "no AL project root (app.json) found under -Root; pass -AlRoot to run this analyzer",
+      "error": null,
+      "durationMs": 0,
+      "mdPath": null,
+      "jsonPath": null
+    },
+    {
+      "child": "Kritical.Lens.SchemaCompleteness",
+      "ran": false,
+      "skipped": true,
+      "reason": "SchemaCompleteness needs -InventoryPath + -ModuleDir (M365DSC); not supplied",
+      "error": null,
+      "durationMs": 0,
+      "mdPath": null,
+      "jsonPath": null
+    }
+  ]
+}

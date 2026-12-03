@@ -1,0 +1,14 @@
+{
+  "Generator": "Kritical.Lens.SqlMiner",
+  "Version": "0.1.0",
+  "Utc": "2026-07-25T05:20:53.0137582Z",
+  "Root": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.Lens.SchemaCompleteness",
+  "Totals": {
+    "EmbeddedBlocks": 0,
+    "ScriptsScanned": 13,
+    "SqlFiles": 0
+  },
+  "ByPurpose": [],
+  "ByReuse": [],
+  "Catalog": []
+}

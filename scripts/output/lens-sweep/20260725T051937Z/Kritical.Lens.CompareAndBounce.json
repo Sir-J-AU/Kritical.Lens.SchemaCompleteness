@@ -1,0 +1,31 @@
+{
+  "Generator": "Kritical.Lens.CompareAndBounce",
+  "Version": "0.1.0",
+  "Utc": "2026-07-25T05:19:39.6811179Z",
+  "Root": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.Lens.SchemaCompleteness",
+  "Baseline": "",
+  "TotalObjects": 2,
+  "DriftCount": 2,
+  "ByClass": [
+    {
+      "Class": "ADDED",
+      "Count": 2
+    }
+  ],
+  "Findings": [
+    {
+      "Class": "ADDED",
+      "Kind": "table",
+      "Name": "Fixture Pricing Mirror",
+      "Detail": "New table 'Fixture Pricing Mirror' (id 60100) — no baseline entry",
+      "File": "tests\\Fixtures\\al\\60100-FixturePricingMirror.Table.al"
+    },
+    {
+      "Class": "ADDED",
+      "Kind": "table",
+      "Name": "Fixture Company Mirror",
+      "Detail": "New table 'Fixture Company Mirror' (id 60120) — no baseline entry",
+      "File": "tests\\Fixtures\\al\\60120-FixtureCompanyMirror.Table.al"
+    }
+  ]
+}

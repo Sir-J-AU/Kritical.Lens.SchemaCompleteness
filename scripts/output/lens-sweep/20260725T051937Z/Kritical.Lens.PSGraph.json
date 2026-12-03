@@ -1,0 +1,1908 @@
+{
+  "Generator": "Kritical.Lens.PSGraph",
+  "Version": "0.1.0",
+  "Utc": "2026-07-25T05:19:38.3815817Z",
+  "Root": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.Lens.SchemaCompleteness",
+  "Totals": {
+    "CmdletCalls": 231,
+    "Exports": 1,
+    "Functions": 15,
+    "InProjectCalls": 30,
+    "ExternalCalls": 201,
+    "Files": 14,
+    "TotalLines": 1360
+  },
+  "Findings": [],
+  "Functions": [
+    {
+      "File": "src\\Private\\_DataTypeMap.ps1",
+      "Name": "_KriticalLensCleanBase",
+      "LineNo": 17,
+      "EndLineNo": 21,
+      "LineCount": 5,
+      "ParamCount": 1,
+      "Parameters": [
+        {
+          "Name": "Type",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        }
+      ]
+    },
+    {
+      "File": "src\\Private\\_GateEval.ps1",
+      "Name": "_KriticalLensExtractParamMap",
+      "LineNo": 1,
+      "EndLineNo": 49,
+      "LineCount": 49,
+      "ParamCount": 1,
+      "Parameters": [
+        {
+          "Name": "FnAst",
+          "Type": "System.Object",
+          "Mandatory": false,
+          "HasDefault": false
+        }
+      ]
+    },
+    {
+      "File": "src\\Private\\_GateEval.ps1",
+      "Name": "_KriticalLensEvaluateResource",
+      "LineNo": 51,
+      "EndLineNo": 156,
+      "LineCount": 106,
+      "ParamCount": 2,
+      "Parameters": [
+        {
+          "Name": "Resource",
+          "Type": "System.Object",
+          "Mandatory": false,
+          "HasDefault": false
+        },
+        {
+          "Name": "Primitive",
+          "Type": "System.Object",
+          "Mandatory": false,
+          "HasDefault": false
+        }
+      ]
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "Name": "_KriticalLensIndexPrimitives",
+      "LineNo": 1,
+      "EndLineNo": 104,
+      "LineCount": 104,
+      "ParamCount": 4,
+      "Parameters": [
+        {
+          "Name": "ModuleDir",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        },
+        {
+          "Name": "ModuleFilter",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": true
+        },
+        {
+          "Name": "FunctionPrefix",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        },
+        {
+          "Name": "SupersetHint",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        }
+      ]
+    },
+    {
+      "File": "src\\Private\\_Pax8MirrorMap.ps1",
+      "Name": "_KriticalLensPax8MirrorMap",
+      "LineNo": 1,
+      "EndLineNo": 43,
+      "LineCount": 43,
+      "ParamCount": 0,
+      "Parameters": []
+    },
+    {
+      "File": "src\\Private\\_Pax8MirrorMap.ps1",
+      "Name": "_KriticalLensNormalizeFieldToken",
+      "LineNo": 45,
+      "EndLineNo": 60,
+      "LineCount": 16,
+      "ParamCount": 1,
+      "Parameters": [
+        {
+          "Name": "Raw",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        }
+      ]
+    },
+    {
+      "File": "src\\Private\\_Pax8MirrorMap.ps1",
+      "Name": "_KriticalLensBuildAlFieldIndex",
+      "LineNo": 62,
+      "EndLineNo": 106,
+      "LineCount": 45,
+      "ParamCount": 2,
+      "Parameters": [
+        {
+          "Name": "AlRoot",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        },
+        {
+          "Name": "MaxFiles",
+          "Type": "System.Int32",
+          "Mandatory": false,
+          "HasDefault": true
+        }
+      ]
+    },
+    {
+      "File": "src\\Private\\_Pax8SchemaLoad.ps1",
+      "Name": "_KriticalLensLoadPax8Schemas",
+      "LineNo": 1,
+      "EndLineNo": 98,
+      "LineCount": 98,
+      "ParamCount": 1,
+      "Parameters": [
+        {
+          "Name": "SpecPath",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        }
+      ]
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "Name": "Invoke-KriticalLensAlSchemaCompleteness",
+      "LineNo": 1,
+      "EndLineNo": 280,
+      "LineCount": 280,
+      "ParamCount": 5,
+      "Parameters": [
+        {
+          "Name": "SpecPath",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        },
+        {
+          "Name": "AlRoot",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        },
+        {
+          "Name": "MaxFiles",
+          "Type": "System.Int32",
+          "Mandatory": false,
+          "HasDefault": true
+        },
+        {
+          "Name": "OutputMd",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        },
+        {
+          "Name": "OutputJson",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        }
+      ]
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "Name": "Invoke-KriticalLensSchemaCompleteness",
+      "LineNo": 1,
+      "EndLineNo": 226,
+      "LineCount": 226,
+      "ParamCount": 7,
+      "Parameters": [
+        {
+          "Name": "InventoryPath",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        },
+        {
+          "Name": "ModuleDir",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        },
+        {
+          "Name": "ModuleFilter",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": true
+        },
+        {
+          "Name": "FunctionPrefix",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": true
+        },
+        {
+          "Name": "SupersetHint",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": true
+        },
+        {
+          "Name": "OutputMd",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        },
+        {
+          "Name": "OutputJson",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        }
+      ]
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "Name": "Assert-True",
+      "LineNo": 19,
+      "EndLineNo": 28,
+      "LineCount": 10,
+      "ParamCount": 2,
+      "Parameters": [
+        {
+          "Name": "Condition",
+          "Type": "System.Boolean",
+          "Mandatory": false,
+          "HasDefault": false
+        },
+        {
+          "Name": "Message",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        }
+      ]
+    },
+    {
+      "File": "tests\\Fixtures\\Kritical-M365Sample.psm1",
+      "Name": "New-KriticalSampleUser",
+      "LineNo": 8,
+      "EndLineNo": 17,
+      "LineCount": 10,
+      "ParamCount": 4,
+      "Parameters": [
+        {
+          "Name": "UserPrincipalName",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        },
+        {
+          "Name": "DisplayName",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        },
+        {
+          "Name": "AccountEnabled",
+          "Type": "System.Boolean",
+          "Mandatory": false,
+          "HasDefault": false
+        },
+        {
+          "Name": "UserType",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        }
+      ]
+    },
+    {
+      "File": "tests\\Fixtures\\Kritical-M365Sample.psm1",
+      "Name": "Get-KriticalSampleUser",
+      "LineNo": 20,
+      "EndLineNo": 24,
+      "LineCount": 5,
+      "ParamCount": 1,
+      "Parameters": [
+        {
+          "Name": "UserPrincipalName",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        }
+      ]
+    },
+    {
+      "File": "tests\\Fixtures\\Kritical-M365Sample.psm1",
+      "Name": "New-KriticalSamplePolicy",
+      "LineNo": 27,
+      "EndLineNo": 33,
+      "LineCount": 7,
+      "ParamCount": 2,
+      "Parameters": [
+        {
+          "Name": "DisplayName",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        },
+        {
+          "Name": "IsEnabled",
+          "Type": "System.Boolean",
+          "Mandatory": false,
+          "HasDefault": false
+        }
+      ]
+    },
+    {
+      "File": "tests\\Fixtures\\Kritical-M365Sample.psm1",
+      "Name": "Get-KriticalSamplePolicy",
+      "LineNo": 36,
+      "EndLineNo": 39,
+      "LineCount": 4,
+      "ParamCount": 1,
+      "Parameters": [
+        {
+          "Name": "DisplayName",
+          "Type": "System.String",
+          "Mandatory": false,
+          "HasDefault": false
+        }
+      ]
+    }
+  ],
+  "CmdletCalls": [
+    {
+      "File": "Install.ps1",
+      "LineNo": 11,
+      "Column": 1,
+      "Command": "Write-Host"
+    },
+    {
+      "File": "Install.ps1",
+      "LineNo": 14,
+      "Column": 11,
+      "Command": "Get-Module"
+    },
+    {
+      "File": "Install.ps1",
+      "LineNo": 15,
+      "Column": 5,
+      "Command": "Write-Host"
+    },
+    {
+      "File": "Install.ps1",
+      "LineNo": 16,
+      "Column": 5,
+      "Command": "Install-Module"
+    },
+    {
+      "File": "Install.ps1",
+      "LineNo": 20,
+      "Column": 13,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "Install.ps1",
+      "LineNo": 21,
+      "Column": 11,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "Install.ps1",
+      "LineNo": 24,
+      "Column": 1,
+      "Command": "Import-Module"
+    },
+    {
+      "File": "Install.ps1",
+      "LineNo": 27,
+      "Column": 5,
+      "Command": "Get-Command"
+    },
+    {
+      "File": "Install.ps1",
+      "LineNo": 28,
+      "Column": 17,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "Install.ps1",
+      "LineNo": 29,
+      "Column": 9,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "Install.ps1",
+      "LineNo": 30,
+      "Column": 17,
+      "Command": "Get-Content"
+    },
+    {
+      "File": "Install.ps1",
+      "LineNo": 30,
+      "Column": 59,
+      "Command": "ConvertFrom-Json"
+    },
+    {
+      "File": "Install.ps1",
+      "LineNo": 31,
+      "Column": 9,
+      "Command": "Register-KriticalLensEmitter"
+    },
+    {
+      "File": "Install.ps1",
+      "LineNo": 32,
+      "Column": 9,
+      "Command": "Write-Host"
+    },
+    {
+      "File": "Install.ps1",
+      "LineNo": 36,
+      "Column": 1,
+      "Command": "Write-Host"
+    },
+    {
+      "File": "src\\Kritical.Lens.SchemaCompleteness.psm1",
+      "LineNo": 6,
+      "Column": 12,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "src\\Kritical.Lens.SchemaCompleteness.psm1",
+      "LineNo": 7,
+      "Column": 15,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "src\\Kritical.Lens.SchemaCompleteness.psm1",
+      "LineNo": 8,
+      "Column": 5,
+      "Command": "Get-ChildItem"
+    },
+    {
+      "File": "src\\Kritical.Lens.SchemaCompleteness.psm1",
+      "LineNo": 9,
+      "Column": 9,
+      "Command": "Sort-Object"
+    },
+    {
+      "File": "src\\Kritical.Lens.SchemaCompleteness.psm1",
+      "LineNo": 10,
+      "Column": 9,
+      "Command": "ForEach-Object"
+    },
+    {
+      "File": "src\\Kritical.Lens.SchemaCompleteness.psm1",
+      "LineNo": 13,
+      "Column": 1,
+      "Command": "Export-ModuleMember"
+    },
+    {
+      "File": "src\\Private\\_GateEval.ps1",
+      "LineNo": 81,
+      "Column": 20,
+      "Command": "_KriticalLensExtractParamMap"
+    },
+    {
+      "File": "src\\Private\\_GateEval.ps1",
+      "LineNo": 113,
+      "Column": 23,
+      "Command": "_KriticalLensCleanBase"
+    },
+    {
+      "File": "src\\Private\\_GateEval.ps1",
+      "LineNo": 115,
+      "Column": 21,
+      "Command": "_KriticalLensCleanBase"
+    },
+    {
+      "File": "src\\Private\\_GateEval.ps1",
+      "LineNo": 133,
+      "Column": 45,
+      "Command": "Where-Object"
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineNo": 16,
+      "Column": 15,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineNo": 21,
+      "Column": 16,
+      "Command": "Get-ChildItem"
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineNo": 22,
+      "Column": 9,
+      "Command": "Where-Object"
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineNo": 25,
+      "Column": 17,
+      "Command": "Get-Content"
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineNo": 30,
+      "Column": 13,
+      "Command": "Write-Warning"
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineNo": 48,
+      "Column": 40,
+      "Command": "Where-Object"
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineNo": 48,
+      "Column": 79,
+      "Command": "Select-Object"
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineNo": 81,
+      "Column": 37,
+      "Command": "Where-Object"
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineNo": 81,
+      "Column": 92,
+      "Command": "Select-Object"
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineNo": 84,
+      "Column": 37,
+      "Command": "Sort-Object"
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineNo": 84,
+      "Column": 84,
+      "Command": "Select-Object"
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineNo": 89,
+      "Column": 37,
+      "Command": "Where-Object"
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineNo": 89,
+      "Column": 92,
+      "Command": "Select-Object"
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineNo": 92,
+      "Column": 37,
+      "Command": "Sort-Object"
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineNo": 92,
+      "Column": 84,
+      "Command": "Select-Object"
+    },
+    {
+      "File": "src\\Private\\_Pax8MirrorMap.ps1",
+      "LineNo": 75,
+      "Column": 16,
+      "Command": "Get-ChildItem"
+    },
+    {
+      "File": "src\\Private\\_Pax8MirrorMap.ps1",
+      "LineNo": 76,
+      "Column": 9,
+      "Command": "Where-Object"
+    },
+    {
+      "File": "src\\Private\\_Pax8MirrorMap.ps1",
+      "LineNo": 77,
+      "Column": 48,
+      "Command": "Select-Object"
+    },
+    {
+      "File": "src\\Private\\_Pax8MirrorMap.ps1",
+      "LineNo": 82,
+      "Column": 22,
+      "Command": "Get-Content"
+    },
+    {
+      "File": "src\\Private\\_Pax8MirrorMap.ps1",
+      "LineNo": 84,
+      "Column": 18,
+      "Command": "ConvertTo-KritAlFileModel"
+    },
+    {
+      "File": "src\\Private\\_Pax8MirrorMap.ps1",
+      "LineNo": 94,
+      "Column": 38,
+      "Command": "_KriticalLensNormalizeFieldToken"
+    },
+    {
+      "File": "src\\Private\\_Pax8SchemaLoad.ps1",
+      "LineNo": 30,
+      "Column": 15,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "src\\Private\\_Pax8SchemaLoad.ps1",
+      "LineNo": 35,
+      "Column": 17,
+      "Command": "Get-Content"
+    },
+    {
+      "File": "src\\Private\\_Pax8SchemaLoad.ps1",
+      "LineNo": 35,
+      "Column": 59,
+      "Command": "ConvertFrom-Json"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 72,
+      "Column": 15,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 75,
+      "Column": 15,
+      "Command": "Get-Command"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 79,
+      "Column": 16,
+      "Command": "_KriticalLensLoadPax8Schemas"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 80,
+      "Column": 18,
+      "Command": "_KriticalLensPax8MirrorMap"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 81,
+      "Column": 5,
+      "Command": "Write-Verbose"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 83,
+      "Column": 16,
+      "Command": "_KriticalLensBuildAlFieldIndex"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 84,
+      "Column": 5,
+      "Command": "Write-Verbose"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 95,
+      "Column": 41,
+      "Command": "Sort-Object"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 145,
+      "Column": 20,
+      "Command": "_KriticalLensNormalizeFieldToken"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 168,
+      "Column": 57,
+      "Command": "Where-Object"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 168,
+      "Column": 109,
+      "Command": "Select-Object"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 191,
+      "Column": 24,
+      "Command": "Group-Object"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 191,
+      "Column": 45,
+      "Command": "Sort-Object"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 191,
+      "Column": 77,
+      "Command": "ForEach-Object"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 196,
+      "Column": 15,
+      "Command": "New-Object"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 249,
+      "Column": 16,
+      "Command": "Split-Path"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 250,
+      "Column": 29,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 250,
+      "Column": 61,
+      "Command": "New-Item"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 250,
+      "Column": 110,
+      "Command": "Out-Null"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 251,
+      "Column": 9,
+      "Command": "Set-Content"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 258,
+      "Column": 26,
+      "Command": "Get-Date"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 267,
+      "Column": 16,
+      "Command": "Split-Path"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 268,
+      "Column": 29,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 268,
+      "Column": 61,
+      "Command": "New-Item"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 268,
+      "Column": 110,
+      "Command": "Out-Null"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 269,
+      "Column": 16,
+      "Command": "ConvertTo-Json"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineNo": 269,
+      "Column": 43,
+      "Command": "Set-Content"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 79,
+      "Column": 15,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 82,
+      "Column": 15,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 86,
+      "Column": 5,
+      "Command": "Write-Verbose"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 88,
+      "Column": 16,
+      "Command": "Get-Content"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 88,
+      "Column": 63,
+      "Command": "ConvertFrom-Json"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 99,
+      "Column": 37,
+      "Command": "Where-Object"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 100,
+      "Column": 5,
+      "Command": "Write-Verbose"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 102,
+      "Column": 19,
+      "Command": "_KriticalLensIndexPrimitives"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 108,
+      "Column": 5,
+      "Command": "Write-Verbose"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 120,
+      "Column": 34,
+      "Command": "Sort-Object"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 122,
+      "Column": 17,
+      "Command": "_KriticalLensEvaluateResource"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 143,
+      "Column": 36,
+      "Command": "ForEach-Object"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 143,
+      "Column": 77,
+      "Command": "Measure-Object"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 146,
+      "Column": 24,
+      "Command": "Group-Object"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 146,
+      "Column": 45,
+      "Command": "Sort-Object"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 146,
+      "Column": 77,
+      "Command": "ForEach-Object"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 152,
+      "Column": 15,
+      "Command": "New-Object"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 202,
+      "Column": 9,
+      "Command": "Set-Content"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 210,
+      "Column": 26,
+      "Command": "Get-Date"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 216,
+      "Column": 16,
+      "Command": "ConvertTo-Json"
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineNo": 216,
+      "Column": 43,
+      "Command": "Set-Content"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 11,
+      "Column": 9,
+      "Command": "Split-Path"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 13,
+      "Column": 1,
+      "Command": "Import-Module"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 13,
+      "Column": 16,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 26,
+      "Column": 9,
+      "Command": "Write-Host"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 30,
+      "Column": 1,
+      "Command": "Write-Host"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 32,
+      "Column": 15,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 33,
+      "Column": 15,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 35,
+      "Column": 11,
+      "Command": "Invoke-KriticalLensSchemaCompleteness"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 40,
+      "Column": 1,
+      "Command": "Assert-True"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 41,
+      "Column": 1,
+      "Command": "Assert-True"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 42,
+      "Column": 1,
+      "Command": "Assert-True"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 43,
+      "Column": 1,
+      "Command": "Assert-True"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 44,
+      "Column": 1,
+      "Command": "Assert-True"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 45,
+      "Column": 1,
+      "Command": "Assert-True"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 46,
+      "Column": 1,
+      "Command": "Assert-True"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 49,
+      "Column": 29,
+      "Command": "Where-Object"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 50,
+      "Column": 1,
+      "Command": "Assert-True"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 52,
+      "Column": 5,
+      "Command": "Assert-True"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 56,
+      "Column": 11,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 56,
+      "Column": 64,
+      "Command": "Get-Random"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 57,
+      "Column": 13,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 57,
+      "Column": 68,
+      "Command": "Get-Random"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 58,
+      "Column": 12,
+      "Command": "Invoke-KriticalLensSchemaCompleteness"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 65,
+      "Column": 1,
+      "Command": "Assert-True"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 65,
+      "Column": 14,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 66,
+      "Column": 1,
+      "Command": "Assert-True"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 66,
+      "Column": 14,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 68,
+      "Column": 5,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 69,
+      "Column": 11,
+      "Command": "Get-Content"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 70,
+      "Column": 5,
+      "Command": "Assert-True"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 71,
+      "Column": 5,
+      "Command": "Assert-True"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 72,
+      "Column": 5,
+      "Command": "Remove-Item"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 74,
+      "Column": 5,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 75,
+      "Column": 10,
+      "Command": "Get-Content"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 75,
+      "Column": 39,
+      "Command": "ConvertFrom-Json"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 76,
+      "Column": 5,
+      "Command": "Assert-True"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 77,
+      "Column": 5,
+      "Command": "Assert-True"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 78,
+      "Column": 5,
+      "Command": "Remove-Item"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 81,
+      "Column": 1,
+      "Command": "Write-Host"
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineNo": 82,
+      "Column": 1,
+      "Command": "Write-Host"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 6,
+      "Column": 1,
+      "Command": "BeforeAll"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 7,
+      "Column": 21,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 8,
+      "Column": 9,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 9,
+      "Column": 9,
+      "Command": "Import-Module"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 13,
+      "Column": 1,
+      "Command": "Describe"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 14,
+      "Column": 5,
+      "Command": "It"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 15,
+      "Column": 25,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 16,
+      "Column": 9,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 16,
+      "Column": 48,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 17,
+      "Column": 14,
+      "Command": "Test-ModuleManifest"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 18,
+      "Column": 14,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 21,
+      "Column": 5,
+      "Command": "It"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 22,
+      "Column": 25,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 23,
+      "Column": 14,
+      "Command": "Test-ModuleManifest"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 26,
+      "Column": 38,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 29,
+      "Column": 5,
+      "Command": "It"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 30,
+      "Column": 21,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 31,
+      "Column": 19,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 32,
+      "Column": 25,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 34,
+      "Column": 9,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 34,
+      "Column": 44,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 35,
+      "Column": 17,
+      "Command": "Get-Content"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 35,
+      "Column": 59,
+      "Command": "ConvertFrom-Json"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 36,
+      "Column": 22,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 37,
+      "Column": 26,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 38,
+      "Column": 25,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineNo": 39,
+      "Column": 30,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 8,
+      "Column": 17,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 11,
+      "Column": 38,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 11,
+      "Column": 83,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 13,
+      "Column": 1,
+      "Command": "BeforeAll"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 14,
+      "Column": 13,
+      "Command": "Split-Path"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 14,
+      "Column": 33,
+      "Command": "Split-Path"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 16,
+      "Column": 9,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 16,
+      "Column": 54,
+      "Command": "Import-Module"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 17,
+      "Column": 5,
+      "Command": "Import-Module"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 17,
+      "Column": 20,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 19,
+      "Column": 27,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 20,
+      "Column": 27,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 21,
+      "Column": 27,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 27,
+      "Column": 1,
+      "Command": "Describe"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 29,
+      "Column": 5,
+      "Command": "BeforeAll"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 30,
+      "Column": 23,
+      "Command": "Invoke-KriticalLensAlSchemaCompleteness"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 34,
+      "Column": 5,
+      "Command": "It"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 35,
+      "Column": 23,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 36,
+      "Column": 31,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 37,
+      "Column": 32,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 40,
+      "Column": 5,
+      "Command": "It"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 41,
+      "Column": 37,
+      "Command": "Where-Object"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 42,
+      "Column": 14,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 43,
+      "Column": 21,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 44,
+      "Column": 22,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 45,
+      "Column": 26,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 48,
+      "Column": 5,
+      "Command": "It"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 49,
+      "Column": 37,
+      "Command": "Where-Object"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 50,
+      "Column": 14,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 51,
+      "Column": 21,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 52,
+      "Column": 22,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 54,
+      "Column": 28,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 55,
+      "Column": 28,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 58,
+      "Column": 5,
+      "Command": "It"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 59,
+      "Column": 33,
+      "Command": "Where-Object"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 60,
+      "Column": 14,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 63,
+      "Column": 5,
+      "Command": "It"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 64,
+      "Column": 33,
+      "Command": "Where-Object"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 65,
+      "Column": 14,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 68,
+      "Column": 5,
+      "Command": "It"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 69,
+      "Column": 33,
+      "Command": "Where-Object"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 70,
+      "Column": 14,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 73,
+      "Column": 5,
+      "Command": "It"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 74,
+      "Column": 15,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 74,
+      "Column": 55,
+      "Command": "Get-Random"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 75,
+      "Column": 15,
+      "Command": "Join-Path"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 75,
+      "Column": 57,
+      "Command": "Get-Random"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 76,
+      "Column": 17,
+      "Command": "Invoke-KriticalLensAlSchemaCompleteness"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 77,
+      "Column": 9,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 77,
+      "Column": 25,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 78,
+      "Column": 9,
+      "Command": "Test-Path"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 78,
+      "Column": 25,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 79,
+      "Column": 10,
+      "Command": "Get-Content"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 79,
+      "Column": 34,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 80,
+      "Column": 14,
+      "Command": "Get-Content"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 80,
+      "Column": 37,
+      "Command": "ConvertFrom-Json"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 81,
+      "Column": 24,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 82,
+      "Column": 9,
+      "Command": "Remove-Item"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 86,
+      "Column": 1,
+      "Command": "Describe"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 88,
+      "Column": 5,
+      "Command": "BeforeAll"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 89,
+      "Column": 24,
+      "Command": "Invoke-KriticalLensAlSchemaCompleteness"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 93,
+      "Column": 5,
+      "Command": "It"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 94,
+      "Column": 40,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 97,
+      "Column": 5,
+      "Command": "It"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 98,
+      "Column": 38,
+      "Command": "Where-Object"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 99,
+      "Column": 14,
+      "Command": "Should"
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineNo": 100,
+      "Column": 29,
+      "Command": "Should"
+    }
+  ],
+  "Exports": [
+    {
+      "File": "src\\Kritical.Lens.SchemaCompleteness.psm1",
+      "LineNo": 13,
+      "Detail": "Export-ModuleMember -Function 'Invoke-KriticalLensSchemaCompleteness', 'Invoke-KriticalLensAlSchemaCompleteness'"
+    }
+  ],
+  "ByFile": [
+    {
+      "File": "Install.ps1",
+      "LineCount": 37,
+      "FunctionCount": 0,
+      "CmdletCallCount": 15,
+      "ImportCount": 1,
+      "DotSourceCount": 0,
+      "ExportCount": 0,
+      "ParseErrorCount": 0
+    },
+    {
+      "File": "src\\Kritical.Lens.SchemaCompleteness.psd1",
+      "LineCount": 42,
+      "FunctionCount": 0,
+      "CmdletCallCount": 0,
+      "ImportCount": 0,
+      "DotSourceCount": 0,
+      "ExportCount": 0,
+      "ParseErrorCount": 0
+    },
+    {
+      "File": "src\\Kritical.Lens.SchemaCompleteness.psm1",
+      "LineCount": 14,
+      "FunctionCount": 0,
+      "CmdletCallCount": 6,
+      "ImportCount": 0,
+      "DotSourceCount": 1,
+      "ExportCount": 1,
+      "ParseErrorCount": 0
+    },
+    {
+      "File": "src\\Private\\_DataTypeMap.ps1",
+      "LineCount": 22,
+      "FunctionCount": 1,
+      "CmdletCallCount": 0,
+      "ImportCount": 0,
+      "DotSourceCount": 0,
+      "ExportCount": 0,
+      "ParseErrorCount": 0
+    },
+    {
+      "File": "src\\Private\\_GateEval.ps1",
+      "LineCount": 157,
+      "FunctionCount": 2,
+      "CmdletCallCount": 4,
+      "ImportCount": 0,
+      "DotSourceCount": 0,
+      "ExportCount": 0,
+      "ParseErrorCount": 0
+    },
+    {
+      "File": "src\\Private\\_IndexKritPrimitives.ps1",
+      "LineCount": 105,
+      "FunctionCount": 1,
+      "CmdletCallCount": 15,
+      "ImportCount": 0,
+      "DotSourceCount": 0,
+      "ExportCount": 0,
+      "ParseErrorCount": 0
+    },
+    {
+      "File": "src\\Private\\_Pax8MirrorMap.ps1",
+      "LineCount": 107,
+      "FunctionCount": 3,
+      "CmdletCallCount": 6,
+      "ImportCount": 0,
+      "DotSourceCount": 0,
+      "ExportCount": 0,
+      "ParseErrorCount": 0
+    },
+    {
+      "File": "src\\Private\\_Pax8SchemaLoad.ps1",
+      "LineCount": 99,
+      "FunctionCount": 1,
+      "CmdletCallCount": 3,
+      "ImportCount": 0,
+      "DotSourceCount": 0,
+      "ExportCount": 0,
+      "ParseErrorCount": 0
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensAlSchemaCompleteness.ps1",
+      "LineCount": 281,
+      "FunctionCount": 1,
+      "CmdletCallCount": 27,
+      "ImportCount": 0,
+      "DotSourceCount": 0,
+      "ExportCount": 0,
+      "ParseErrorCount": 0
+    },
+    {
+      "File": "src\\Public\\Invoke-KriticalLensSchemaCompleteness.ps1",
+      "LineCount": 227,
+      "FunctionCount": 1,
+      "CmdletCallCount": 21,
+      "ImportCount": 0,
+      "DotSourceCount": 0,
+      "ExportCount": 0,
+      "ParseErrorCount": 0
+    },
+    {
+      "File": "tests\\Invoke-AllTests.ps1",
+      "LineCount": 84,
+      "FunctionCount": 1,
+      "CmdletCallCount": 40,
+      "ImportCount": 1,
+      "DotSourceCount": 0,
+      "ExportCount": 0,
+      "ParseErrorCount": 0
+    },
+    {
+      "File": "tests\\Kritical.Lens.SchemaCompleteness.Smoke.Tests.ps1",
+      "LineCount": 42,
+      "FunctionCount": 0,
+      "CmdletCallCount": 27,
+      "ImportCount": 1,
+      "DotSourceCount": 0,
+      "ExportCount": 0,
+      "ParseErrorCount": 0
+    },
+    {
+      "File": "tests\\Fixtures\\Kritical-M365Sample.psm1",
+      "LineCount": 40,
+      "FunctionCount": 4,
+      "CmdletCallCount": 0,
+      "ImportCount": 0,
+      "DotSourceCount": 0,
+      "ExportCount": 0,
+      "ParseErrorCount": 0
+    },
+    {
+      "File": "tests\\Unit\\Invoke-KriticalLensAlSchemaCompleteness.Tests.ps1",
+      "LineCount": 103,
+      "FunctionCount": 0,
+      "CmdletCallCount": 67,
+      "ImportCount": 2,
+      "DotSourceCount": 0,
+      "ExportCount": 0,
+      "ParseErrorCount": 0
+    }
+  ]
+}
